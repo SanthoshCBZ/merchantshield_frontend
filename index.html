@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f4fb">
+    <title>Sign in | Merchant Shield</title>
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        background: #f6f4fb;
+        color: #26213a;
+        font-family: system-ui, sans-serif;
+      }
+
+      #root {
+        width: 100%;
+        min-height: 100vh;
+      }
+
+      #root:empty {
+        display: none;
+      }
+
+      .startup-message {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        width: min(440px, calc(100vw - 48px));
+        max-width: 440px;
+        margin: 0;
+        padding: 28px;
+        border: 1px solid #e9e4f2;
+        border-radius: 16px;
+        background: #fff;
+        line-height: 1.6;
+        transform: translate(-50%, -50%);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main class="startup-message">
+        <h1>Start the React app</h1>
+        <p>This page must run through Vite; opening <code>index.html</code> directly will not load React.</p>
+        <p>From the project root, run <code>npm install</code> and then <code>npm run dev</code>. Open the local URL Vite prints.</p>
+      </main>
+    </div>
+    <script type="module" src="./src/main.jsx"></script>
+  </body>
+</html>
