@@ -1,14 +1,19 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import { useSelector } from "react-redux";
+import ApprovalsPage from "./pages/ApprovalsPage.jsx";
 import CasePage from "./pages/CasePage.jsx";
 import CasesPage from "./pages/CasesPage.jsx";
 import CategoriesPage from "./pages/CategoriesPage.jsx";
+import CrewPage from "./pages/CrewPage.jsx";
+import CrewRunPage from "./pages/CrewRunPage.jsx";
 import FieldPage from "./pages/FieldPage.jsx";
 import FieldsPage from "./pages/FieldsPage.jsx";
 import InsightsPage from "./pages/InsightsPage.jsx";
 import IssuesPage from "./pages/IssuesPage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
+import OpsPage from "./pages/OpsPage.jsx";
 import OverviewPage from "./pages/OverviewPage.jsx";
+import ShowcasePage from "./pages/ShowcasePage.jsx";
 import TrendsPage from "./pages/TrendsPage.jsx";
 import Shell from "./components/Shell.jsx";
 
@@ -31,6 +36,11 @@ export default function App() {
         }
       >
         <Route index element={<OverviewPage />} />
+        <Route path="crew" element={<CrewPage />} />
+        <Route path="crew/:runId" element={<CrewRunPage />} />
+        <Route path="ops" element={<OpsPage />} />
+        <Route path="approvals" element={<ApprovalsPage />} />
+        <Route path="showcase" element={<ShowcasePage />} />
         <Route path="clients" element={<Navigate to="/" replace />} />
         <Route path="clients/:clientId" element={<Navigate to="/" replace />} />
         <Route path="categories" element={<CategoriesPage />} />

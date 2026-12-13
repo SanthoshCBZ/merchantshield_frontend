@@ -34,11 +34,11 @@ export default function LoginPage() {
     <main className="login-shell">
       <section className="login-copy">
         <div>
-          <Brand subtitle="AI field accuracy" light />
-          <h1>See where the first API still needs a human.</h1>
+          <Brand subtitle="Agentic WRM crew" light />
+          <h1>Scrape, report, review, then improve with a human.</h1>
           <p>
-            Rank designed-field accuracy for the last 15 days by category, field, issue, case, insight and daily
-            trend, including how many fields were edited and how many needed no edit.
+            The crew scrapes the merchant site, writes the report and shares it with OPS. Midnight compares that
+            report with the OPS final. Scraper changes and new feature development both wait for approval.
           </p>
         </div>
         <div className="login-art" aria-hidden="true">
@@ -56,8 +56,8 @@ export default function LoginPage() {
             <dd>Designed only</dd>
           </div>
           <div>
-            <dt>Score</dt>
-            <dd>On demand</dd>
+            <dt>Gate</dt>
+            <dd>Human approval</dd>
           </div>
         </dl>
       </section>
@@ -65,7 +65,7 @@ export default function LoginPage() {
         <div>
           <p className="kicker">Analyst access</p>
           <h2>Enter the workspace</h2>
-          <p className="sub">Sign in to review field accuracy, edits and cases.</p>
+          <p className="sub">Sign in to run the crew, review OPS packets and approve improvements.</p>
         </div>
         <label>
           Work email

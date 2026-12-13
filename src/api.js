@@ -23,7 +23,7 @@ async function baseQuery(args, api, extraOptions) {
 export const analysisApi = createApi({
   reducerPath: "analysisApi",
   baseQuery,
-  tagTypes: ["Analysis"],
+  tagTypes: ["Analysis", "Crew", "Showcase"],
   endpoints: (builder) => ({
     login: builder.mutation({
       query: (body) => ({ url: "/auth/login", method: "POST", body }),
@@ -94,6 +94,69 @@ export const analysisApi = createApi({
       }),
       invalidatesTags: ["Analysis"],
     }),
+    getCrew: builder.query({
+      query: () => "/crew",
+      providesTags: ["Crew"],
+    }),
+    getCrewRun: builder.query({
+      query: (runId) => `/crew/runs/${encodeURIComponent(runId)}`,
+      providesTags: ["Crew"],
+    }),
+    startCrewRun: builder.mutation({
+      query: (body) => ({ url: "/crew/runs", method: "POST", body }),
+      invalidatesTags: ["Crew"],
+    }),
+    reviewCrewRun: builder.mutation({
+      query: ({ runId, ...body }) => ({
+        url: `/crew/runs/${encodeURIComponent(runId)}/review`,
+        method: "POST",
+        body,
+      }),
+      invalidatesTags: ["Crew"],
+    }),
+    runMidnight: builder.mutation({
+      query: () => ({ url: "/crew/midnight", method: "POST" }),
+      invalidatesTags: ["Crew"],
+    }),
+    decideImprovement: builder.mutation({
+      query: ({ id, ...body }) => ({
+        url: `/crew/improvements/${encodeURIComponent(id)}/decide`,
+        method: "POST",
+        body,
+      }),
+      invalidatesTags: ["Crew"],
+    }),
+    proposeFeature: builder.mutation({
+      query: (body) => ({ url: "/crew/features", method: "POST", body }),
+      invalidatesTags: ["Crew"],
+    }),
+    decideFeature: builder.mutation({
+      query: ({ id, ...body }) => ({
+        url: `/crew/features/${encodeURIComponent(id)}/decide`,
+        method: "POST",
+        body,
+      }),
+      invalidatesTags: ["Crew"],
+    }),
+    developFeature: builder.mutation({
+      query: (id) => ({
+        url: `/crew/features/${encodeURIComponent(id)}/develop`,
+        method: "POST",
+      }),
+      invalidatesTags: ["Crew"],
+    }),
+    deployCrew: builder.mutation({
+      query: () => ({ url: "/crew/deploy", method: "POST" }),
+      invalidatesTags: ["Crew"],
+    }),
+    getShowcase: builder.query({
+      query: () => "/showcase",
+      providesTags: ["Showcase"],
+    }),
+    seedShowcase: builder.mutation({
+      query: () => ({ url: "/showcase/seed", method: "POST" }),
+      invalidatesTags: ["Showcase"],
+    }),
   }),
 });
 
@@ -113,6 +176,18 @@ export const {
   useGetFieldQuery,
   useGetFieldRowsQuery,
   useScoreCasesMutation,
+  useGetCrewQuery,
+  useGetCrewRunQuery,
+  useStartCrewRunMutation,
+  useReviewCrewRunMutation,
+  useRunMidnightMutation,
+  useDecideImprovementMutation,
+  useProposeFeatureMutation,
+  useDecideFeatureMutation,
+  useDevelopFeatureMutation,
+  useDeployCrewMutation,
+  useGetShowcaseQuery,
+  useSeedShowcaseMutation,
 } = analysisApi;
 
 export async function downloadExport(token, params) {
