@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Navigate, useNavigate } from "react-router-dom";
+import { Link, Navigate, useNavigate } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { useLoginMutation } from "../api";
 import { signedIn } from "../authSlice";
@@ -16,7 +16,7 @@ export default function LoginPage() {
   const [password, setPassword] = useState("Accuracy@2026");
   const [error, setError] = useState("");
 
-  if (token) return <Navigate to="/" replace />;
+  if (token) return <Navigate to="/overview" replace />;
 
   async function handleSubmit(event) {
     event.preventDefault();
@@ -24,7 +24,7 @@ export default function LoginPage() {
     try {
       const result = await login({ email, password }).unwrap();
       dispatch(signedIn(result));
-      navigate("/");
+      navigate("/overview");
     } catch {
       setError("Sign-in failed. Start the Python API, then use the analyst credentials below.");
     }
@@ -34,11 +34,14 @@ export default function LoginPage() {
     <main className="login-shell">
       <section className="login-copy">
         <div>
-          <Brand subtitle="Agentic WRM crew" light />
-          <h1>Scrape, report, review, then improve with a human.</h1>
+          <Link to="/" className="login-brand">
+            <Brand subtitle="Agentic WRM crew" light />
+          </Link>
+          <h1>Scrape, review, share, compare, then ship only after approval.</h1>
           <p>
-            The crew scrapes the merchant site, writes the report and shares it with OPS. Midnight compares that
-            report with the OPS final. Scraper changes and new feature development both wait for approval.
+            Agentic AI scrapes the merchant website. A person reviews the report and shares it with the client.
+            End of day compares scraped fields with the final. AI suggests the change, the user approves, code
+            is pushed to GitHub, and production waits for one more approval.
           </p>
         </div>
         <div className="login-art" aria-hidden="true">
@@ -65,7 +68,7 @@ export default function LoginPage() {
         <div>
           <p className="kicker">Analyst access</p>
           <h2>Enter the workspace</h2>
-          <p className="sub">Sign in to run the crew, review OPS packets and approve improvements.</p>
+          <p className="sub">Sign in to run the agentic crew, review reports and approve AI changes.</p>
         </div>
         <label>
           Work email
@@ -80,6 +83,7 @@ export default function LoginPage() {
           {isLoading ? "Checking access…" : "Sign in"}
         </button>
         <p className="hint">lijo.john@chargebackzero.com · Accuracy@2026</p>
+        <Link className="login-home" to="/">Back to home</Link>
       </form>
     </main>
   );

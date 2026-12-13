@@ -61,7 +61,7 @@ export default function OpsPage() {
         <div className="panel-head">
           <div>
             <h2>Reviewed, waiting for midnight</h2>
-            <p>These finals will be compared with the first AI report at 00:00 IST.</p>
+            <p>These finals wait for an on-demand comparison. No cron runs this job.</p>
           </div>
         </div>
         <div className="table-wrap">

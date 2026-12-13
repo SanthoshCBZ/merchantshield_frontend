@@ -27,7 +27,7 @@ export default function CrewPage() {
     setError("");
     try {
       const run = await startRun({ url }).unwrap();
-      setNotice(`${run.caseId} scraped, reported and shared with OPS.`);
+      setNotice(`${run.caseId} scraped, reported, reviewed and ready to share with the client.`);
       navigate(`/crew/${run.id}`);
     } catch (err) {
       setError(err?.data?.detail || "Could not start the crew run.");
@@ -52,17 +52,18 @@ export default function CrewPage() {
       <header className="page-head">
         <div>
           <p className="eyebrow">Agentic crew</p>
-          <h1>Scrape, report, review, improve</h1>
+          <h1>Scrape, review, share, compare, approve</h1>
           <p>
-            The scraper and AI write the first report and share it with OPS. Midnight compares that report with the
-            OPS final. Insights wait for a human. Feature development also waits for approval before any build starts.
+            Agentic AI scrapes the merchant website. A person reviews the report and shares it with the client.
+            End of day compares scraped fields with the final. AI analysis and suggestions wait for approval.
+            Approved work is coded, pushed to GitHub, and deployed to production only after approval.
           </p>
         </div>
         <div className="page-head-actions">
           <button type="button" className="primary" onClick={() => void handleMidnight()} disabled={comparing}>
             {comparing ? "Comparing…" : "Run midnight comparison"}
           </button>
-          <small>Scheduled for 00:00 IST. Use this control to run the same job now.</small>
+          <small>Runs on demand. No cron is scheduled for this comparison.</small>
         </div>
       </header>
       {notice ? <p className="notice">{notice}</p> : null}
@@ -105,7 +106,7 @@ export default function CrewPage() {
           <div className="panel-head">
             <div>
               <h2>Start a crew run</h2>
-              <p>The crew scrapes the site, writes the designed-field report, and shares it with OPS.</p>
+              <p>The crew scrapes the website, writes the report, and shares the reviewed case with the client.</p>
             </div>
           </div>
           <form className="crew-form" onSubmit={handleStart}>

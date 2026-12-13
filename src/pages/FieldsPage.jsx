@@ -17,8 +17,7 @@ export default function FieldsPage() {
   const category = searchParams.get("category") || "";
   const fieldKind = searchParams.get("fieldKind") || "";
   const find = searchParams.get("find") || "";
-  const issuesOnly = searchParams.get("issuesOnly") || "";
-  const { data, isFetching } = useGetFieldsQuery(compactParams({ clientId, category, fieldKind, find, issuesOnly }));
+  const { data, isFetching } = useGetFieldsQuery(compactParams({ clientId, category, fieldKind, find }));
   const fields = data?.fields || [];
   const categoryLabel = category ? fields[0]?.categoryLabel : "";
 
@@ -67,9 +66,6 @@ export default function FieldsPage() {
               {label}
             </button>
           ))}
-          <button type="button" className={issuesOnly === "1" ? "active" : ""} onClick={() => patch({ issuesOnly: issuesOnly === "1" ? "" : "1" })}>
-            Issues only
-          </button>
         </div>
       </div>
       <section className="panel">

@@ -1,4 +1,4 @@
-import { NavLink, Outlet, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, NavLink, Outlet, useNavigate, useSearchParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { signedOut } from "../authSlice";
 import Brand from "./Brand";
@@ -113,7 +113,7 @@ function Icon({ name }) {
 const GROUPS = [
   {
     label: "Workspace",
-    links: [["/", "Overview", "overview"]],
+    links: [["/overview", "Overview", "overview"]],
   },
   {
     label: "Crew",
@@ -159,13 +159,15 @@ export default function Shell() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <Brand subtitle="Signal board" />
+        <Link to="/" className="brand-link" aria-label="Acuris AI home">
+          <Brand subtitle="Signal board" />
+        </Link>
         <nav>
           {GROUPS.map((group) => (
             <div key={group.label} className="nav-group">
               <p>{group.label}</p>
               {group.links.map(([to, label, icon]) => (
-                <NavLink key={to} to={withClient(to, clientId)} end={to === "/"}>
+                <NavLink key={to} to={withClient(to, clientId)} end={to === "/overview"}>
                   <Icon name={icon} />
                   <span>{label}</span>
                 </NavLink>
@@ -185,7 +187,7 @@ export default function Shell() {
             type="button"
             onClick={() => {
               dispatch(signedOut());
-              navigate("/login");
+              navigate("/");
             }}
           >
             Sign out

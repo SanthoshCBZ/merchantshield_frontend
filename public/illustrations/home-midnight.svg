@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none" role="img" aria-label="Midnight comparison of the first report and the OPS final">
+  <rect width="640" height="480" rx="28" fill="#17130F"/>
+  <circle cx="508" cy="92" r="54" fill="#F6E7C1"/>
+  <circle cx="526" cy="84" r="46" fill="#17130F"/>
+  <circle cx="118" cy="78" r="3" fill="#F6E7C1"/>
+  <circle cx="168" cy="48" r="2.4" fill="#F0C4A8"/>
+  <circle cx="246" cy="86" r="2" fill="#FFF8F0"/>
+  <circle cx="92" cy="140" r="2.2" fill="#F6E7C1"/>
+  <circle cx="580" cy="168" r="2.4" fill="#F0C4A8"/>
+  <path d="M0 360c120-30 230-18 346 8 102 22 196 18 294-8v120H0V360Z" fill="#231E19"/>
+
+  <rect x="248" y="78" width="144" height="144" rx="72" fill="#2D241C" stroke="#F0C4A8" stroke-width="4"/>
+  <circle cx="320" cy="150" r="6" fill="#F0C4A8"/>
+  <path d="M320 150V96" stroke="#FFF8F0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M320 150h38" stroke="#C45A2D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 150h10M362 150h10M320 102v-8M320 206v8" stroke="#A69683" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="86" y="268" width="168" height="122" rx="14" fill="#FFFDF9" stroke="#F0C4A8" stroke-width="2.4"/>
+  <path d="M112 298h92" stroke="#C45A2D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M112 324h76M112 348h86" stroke="#D5C8B2" stroke-width="7" stroke-linecap="round"/>
+
+  <rect x="386" y="268" width="168" height="122" rx="14" fill="#FFFDF9" stroke="#F0C4A8" stroke-width="2.4"/>
+  <path d="M412 298h96" stroke="#4FAE8B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M412 324h78M412 348h86" stroke="#D5C8B2" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M254 328c28-24 104-24 132 0" stroke="#C45A2D" stroke-width="4" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <circle cx="320" cy="316" r="14" fill="#C45A2D"/>
+  <path d="M314 316h12M320 310v12" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+</svg>
