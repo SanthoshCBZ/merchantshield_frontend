@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none" role="img" aria-label="Reviewed merchant report shared with the client">
+  <rect width="640" height="480" rx="28" fill="#F7F1E6"/>
+  <circle cx="86" cy="78" r="72" fill="#DCEFE6"/>
+  <circle cx="548" cy="400" r="86" fill="#F3D7C4"/>
+  <path d="M0 392c110-24 216-8 332 14 98 18 200 14 308-12v86H0v-88Z" fill="#EADCC4"/>
+  <rect x="78" y="118" width="188" height="214" rx="16" fill="#FFFDF9" stroke="#1D1915" stroke-width="2.6"/>
+  <path d="M108 154h112" stroke="#1D7A5A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M108 182h92M108 208h104M108 234h78" stroke="#D5C8B2" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="214" cy="284" r="16" fill="#1D7A5A"/>
+  <path d="M206 284h16M214 276v16" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M278 214h84" stroke="#C45A2D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M346 202l20 12-20 12" stroke="#C45A2D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="382" y="108" width="176" height="236" rx="18" fill="#17130F"/>
+  <rect x="406" y="148" width="128" height="92" rx="12" fill="#2D241C"/>
+  <path d="M426 176h88M426 200h64" stroke="#F0C4A8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="432" cy="278" r="18" fill="#C45A2D"/>
+  <circle cx="478" cy="278" r="18" fill="#4FAE8B"/>
+  <circle cx="524" cy="278" r="18" fill="#F0C4A8"/>
+  <g>
+    <circle cx="168" cy="356" r="28" fill="#E8C2A0"/>
+    <path d="M142 350c6-24 46-26 52-2 4-12-6-28-28-30-22-2-34 14-24 32Z" fill="#2A2118"/>
+    <path d="M136 386c14-14 50-14 64 0v48H136v-48Z" fill="#2F5F8A"/>
+  </g>
+</svg>

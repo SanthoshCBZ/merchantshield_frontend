@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none" role="img" aria-label="Approved AI changes written automatically and pushed to GitHub">
+  <rect width="640" height="480" rx="28" fill="#F7F1E6"/>
+  <circle cx="548" cy="86" r="78" fill="#DFEAF4"/>
+  <circle cx="78" cy="404" r="84" fill="#DCEFE6"/>
+  <path d="M0 390c112-22 220-6 334 16 96 18 200 14 306-12v86H0v-90Z" fill="#EADCC4"/>
+  <rect x="72" y="92" width="268" height="268" rx="18" fill="#17130F"/>
+  <rect x="96" y="124" width="220" height="18" rx="9" fill="#2D241C"/>
+  <circle cx="112" cy="133" r="5" fill="#C45A2D"/>
+  <circle cx="128" cy="133" r="5" fill="#D8A53A"/>
+  <circle cx="144" cy="133" r="5" fill="#4FAE8B"/>
+  <path d="M108 176h88" stroke="#4FAE8B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M108 204h148M108 232h120M108 260h136M108 288h92" stroke="#A69683" stroke-width="8" stroke-linecap="round"/>
+  <path d="M252 250l18 18 36-42" stroke="#C45A2D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="372" y="128" width="188" height="188" rx="28" fill="#FFFDF9" stroke="#1D1915" stroke-width="3"/>
+  <circle cx="466" cy="206" r="46" fill="#17130F"/>
+  <path d="M448 198c4-16 32-16 36 0 10-2 16 8 10 18-2 16-18 28-28 28s-26-12-28-28c-6-10 0-20 10-18Z" fill="#FFF8F0"/>
+  <circle cx="454" cy="214" r="4" fill="#17130F"/>
+  <circle cx="478" cy="214" r="4" fill="#17130F"/>
+  <path d="M360 250h-28" stroke="#C45A2D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M344 238l-16 12 16 12" stroke="#C45A2D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="392" y="336" width="148" height="42" rx="21" fill="#C45A2D"/>
+  <path d="M424 357h84" stroke="#FFF8F0" stroke-width="8" stroke-linecap="round"/>
+</svg>

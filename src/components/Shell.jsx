@@ -1,4 +1,4 @@
-import { NavLink, Outlet, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, NavLink, Outlet, useNavigate, useSearchParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { signedOut } from "../authSlice";
 import Brand from "./Brand";
@@ -60,6 +60,40 @@ function Icon({ name }) {
       </svg>
     );
   }
+  if (name === "crew") {
+    return (
+      <svg {...common}>
+        <circle cx="12" cy="12" r="3" />
+        <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" />
+      </svg>
+    );
+  }
+  if (name === "ops") {
+    return (
+      <svg {...common}>
+        <path d="M8 7h11v12H8z" />
+        <path d="M5 9h3v10H5z" />
+        <path d="M11 11h5M11 14h5" />
+      </svg>
+    );
+  }
+  if (name === "showcase") {
+    return (
+      <svg {...common}>
+        <rect x="4" y="5" width="16" height="14" rx="2" />
+        <path d="M8 9h8M8 12h5" />
+        <path d="M16 15.5 18 18" />
+        <circle cx="15" cy="14.5" r="2.2" />
+      </svg>
+    );
+  }
+  if (name === "approvals") {
+    return (
+      <svg {...common}>
+        <path d="M5 12.5 9.2 17 19 7" />
+      </svg>
+    );
+  }
   if (name === "insights") {
     return (
       <svg {...common}>
@@ -79,7 +113,15 @@ function Icon({ name }) {
 const GROUPS = [
   {
     label: "Workspace",
-    links: [["/", "Overview", "overview"]],
+    links: [["/overview", "Overview", "overview"]],
+  },
+  {
+    label: "Crew",
+    links: [
+      ["/crew", "Crew", "crew"],
+      ["/ops", "OPS review", "ops"],
+      ["/approvals", "Approvals", "approvals"],
+    ],
   },
   {
     label: "Analysis",
@@ -93,7 +135,10 @@ const GROUPS = [
   },
   {
     label: "Records",
-    links: [["/cases", "Cases", "cases"]],
+    links: [
+      ["/showcase", "Showcase", "showcase"],
+      ["/cases", "Cases", "cases"],
+    ],
   },
 ];
 
@@ -114,13 +159,15 @@ export default function Shell() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <Brand subtitle="Signal board" />
+        <Link to="/" className="brand-link" aria-label="Acuris AI home">
+          <Brand subtitle="Signal board" />
+        </Link>
         <nav>
           {GROUPS.map((group) => (
             <div key={group.label} className="nav-group">
               <p>{group.label}</p>
               {group.links.map(([to, label, icon]) => (
-                <NavLink key={to} to={withClient(to, clientId)} end={to === "/"}>
+                <NavLink key={to} to={withClient(to, clientId)} end={to === "/overview"}>
                   <Icon name={icon} />
                   <span>{label}</span>
                 </NavLink>
@@ -140,7 +187,7 @@ export default function Shell() {
             type="button"
             onClick={() => {
               dispatch(signedOut());
-              navigate("/login");
+              navigate("/");
             }}
           >
             Sign out

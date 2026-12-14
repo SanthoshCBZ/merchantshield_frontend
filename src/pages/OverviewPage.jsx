@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
-import { useGetAnglesQuery, useGetInsightsQuery, useScoreCasesMutation } from "../api";
+import { useGetAnglesQuery, useGetCrewQuery, useGetInsightsQuery, useScoreCasesMutation } from "../api";
 import DailySummary, { DailyTotals } from "../components/DailySummary";
 import { AccuracyMark, AccuracyRing, IssueMix, RankBar, SparkChart, Stat } from "../components/Viz";
 import { accuracyTone, compactParams, formatCount, formatDate, formatPct, kindLabel, withClient } from "../lib";
@@ -13,6 +13,7 @@ export default function OverviewPage() {
   const params = compactParams({ clientId });
   const { data, isFetching, isError } = useGetAnglesQuery(params);
   const { data: insightData } = useGetInsightsQuery(params);
+  const { data: crew } = useGetCrewQuery();
   const [scoreCases, { isLoading }] = useScoreCasesMutation();
   const overview = data?.overview;
   const trends = data?.trends;
@@ -61,6 +62,27 @@ export default function OverviewPage() {
       </header>
       {notice ? <p className="notice">{notice}</p> : null}
       {isError ? <p className="form-error">Could not load the last 15 days. Sign in again if the session expired.</p> : null}
+
+      <section className="panel">
+        <div className="panel-head">
+          <div>
+            <h2>Agentic crew</h2>
+            <p>
+              Scraper v{crew?.scraper?.version || 1} shares reports with OPS. Midnight comparison, scraper changes and
+              feature development all wait for a human.
+            </p>
+          </div>
+          <Link to="/crew">Open crew</Link>
+        </div>
+        <div className="hero-side crew-overview-stats">
+          <Stat label="OPS queue" value={formatCount(crew?.counts?.pendingOps ?? 0)} tone="risk" />
+          <Stat label="Midnight queue" value={formatCount(crew?.counts?.waitingMidnight ?? 0)} tone="watch" />
+          <Stat
+            label="Approvals"
+            value={formatCount((crew?.counts?.waitingApproval || 0) + (crew?.counts?.pendingFeatures || 0))}
+          />
+        </div>
+      </section>
 
       <section className="hero">
         <AccuracyRing value={overview?.accuracyPct} caption="Category accuracy" loading={isFetching && !overview} />

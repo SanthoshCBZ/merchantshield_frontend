@@ -15,13 +15,12 @@ export default function AnalysisPage() {
   const clientId = searchParams.get("clientId") || HDFC_CLIENT_ID;
   const category = searchParams.get("category") || "";
   const fieldKind = searchParams.get("fieldKind") || "";
-  const issuesOnly = searchParams.get("issuesOnly") || "1";
   const find = searchParams.get("find") || "";
   const [notice, setNotice] = useState("");
 
   const params = useMemo(
-    () => compactParams({ clientId, category, fieldKind, issuesOnly, find }),
-    [clientId, category, fieldKind, issuesOnly, find],
+    () => compactParams({ clientId, category, fieldKind, find }),
+    [clientId, category, fieldKind, find],
   );
 
   const { data: clientsData } = useGetClientsQuery();
@@ -187,13 +186,6 @@ export default function AnalysisPage() {
                 {label}
               </button>
             ))}
-            <button
-              type="button"
-              className={issuesOnly === "1" ? "active" : ""}
-              onClick={() => patch({ issuesOnly: issuesOnly === "1" ? "" : "1" })}
-            >
-              Issues only
-            </button>
           </div>
         </div>
 

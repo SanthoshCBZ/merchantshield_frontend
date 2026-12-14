@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none" role="img" aria-label="Analyst and crew reviewing a merchant storefront and floating reports">
+  <rect width="1200" height="760" rx="36" fill="#F7F1E6"/>
+  <circle cx="980" cy="118" r="210" fill="#F3D7C4"/>
+  <circle cx="168" cy="640" r="180" fill="#DCEFE6"/>
+  <path d="M0 612c140-46 268-28 412 8 132 33 268 48 420 10 146-36 268-18 368 22v108H0V612Z" fill="#EADCC4"/>
+  <path d="M0 668c176-28 318-12 486 18 154 28 318 24 478-8 88-18 164-14 236 8v74H0v-92Z" fill="#E4D3B8"/>
+
+  <g>
+    <rect x="118" y="248" width="392" height="286" rx="18" fill="#FFFDF9" stroke="#1D1915" stroke-width="3"/>
+    <path d="M118 286c28-46 78-46 98-8 22-42 78-40 98 2 20-40 76-42 98 0 22-42 74-40 98 6v48H118v-48Z" fill="#C45A2D"/>
+    <path d="M216 240c0-18 44-18 44 0" stroke="#1D1915" stroke-width="3" fill="none"/>
+    <path d="M368 240c0-18 44-18 44 0" stroke="#1D1915" stroke-width="3" fill="none"/>
+    <rect x="154" y="352" width="118" height="102" rx="10" fill="#DFEAF4" stroke="#1D1915" stroke-width="2.5"/>
+    <rect x="292" y="352" width="86" height="182" rx="10" fill="#F7E4D8" stroke="#1D1915" stroke-width="2.5"/>
+    <circle cx="360" cy="446" r="5" fill="#C45A2D"/>
+    <rect x="398" y="372" width="76" height="82" rx="10" fill="#DCEFE6" stroke="#1D1915" stroke-width="2.5"/>
+    <rect x="168" y="478" width="90" height="10" rx="5" fill="#D5C8B2"/>
+    <rect x="168" y="496" width="62" height="10" rx="5" fill="#E7DDCC"/>
+    <path d="M448 534h92c18 0 28 12 28 28v54H420v-54c0-16 10-28 28-28Z" fill="#1D7A5A"/>
+    <circle cx="494" cy="498" r="28" fill="#4FAE8B"/>
+    <circle cx="532" cy="512" r="18" fill="#1D7A5A"/>
+  </g>
+
+  <g>
+    <rect x="548" y="168" width="214" height="154" rx="16" fill="#FFFDF9" stroke="#1D1915" stroke-width="2.5" transform="rotate(-8 655 245)"/>
+    <path d="M586 196h118" stroke="#C45A2D" stroke-width="8" stroke-linecap="round" transform="rotate(-8 655 245)"/>
+    <path d="M586 222h92M586 246h108M586 270h74" stroke="#D5C8B2" stroke-width="8" stroke-linecap="round" transform="rotate(-8 655 245)"/>
+    <rect x="744" y="214" width="196" height="148" rx="16" fill="#FFFDF9" stroke="#1D1915" stroke-width="2.5" transform="rotate(7 842 288)"/>
+    <path d="M776 246h108" stroke="#1D7A5A" stroke-width="8" stroke-linecap="round" transform="rotate(7 842 288)"/>
+    <path d="M776 272h86M776 296h96M776 320h70" stroke="#D5C8B2" stroke-width="8" stroke-linecap="round" transform="rotate(7 842 288)"/>
+  </g>
+
+  <g>
+    <path d="M868 118 968 154v72c0 58-38 102-100 124-62-22-100-66-100-124v-72l100-36Z" fill="#C45A2D"/>
+    <path d="M868 136 948 165v58c0 44-28 78-80 96-52-18-80-52-80-96v-58l80-29Z" fill="#DD7040"/>
+    <path d="M838 214 860 236l54-58" stroke="#FFF8F0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <ellipse cx="736" cy="624" rx="78" ry="16" fill="#D5C8B2"/>
+    <path d="M694 430c18-28 70-28 86 2l18 78H674l20-80Z" fill="#2F5F8A"/>
+    <circle cx="736" cy="392" r="38" fill="#E8C2A0"/>
+    <path d="M702 384c8-34 60-36 70-2 8-18-8-40-34-42-28-2-46 18-36 44Z" fill="#2A2118"/>
+    <path d="M708 430c8 18 48 18 56 0" stroke="#C98962" stroke-width="3"/>
+    <rect x="704" y="468" width="64" height="18" rx="9" fill="#C45A2D"/>
+    <path d="M688 508h96l-8 92h-80l-8-92Z" fill="#C45A2D"/>
+    <rect x="792" y="454" width="78" height="104" rx="10" fill="#FFFDF9" stroke="#1D1915" stroke-width="2.5"/>
+    <path d="M808 478h46M808 498h38M808 518h42" stroke="#D5C8B2" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="846" cy="542" r="10" fill="#1D7A5A"/>
+  </g>
+
+  <g>
+    <circle cx="1018" cy="468" r="46" fill="#17130F"/>
+    <circle cx="1018" cy="468" r="28" fill="#F0C4A8"/>
+    <circle cx="1010" cy="464" r="4" fill="#1D1915"/>
+    <circle cx="1028" cy="464" r="4" fill="#1D1915"/>
+    <path d="M1006 480c8 8 18 8 26 0" stroke="#1D1915" stroke-width="3" stroke-linecap="round"/>
+    <path d="M978 526c18-16 62-16 80 0v46H978v-46Z" fill="#C45A2D"/>
+    <circle cx="1078" cy="430" r="10" fill="#4FAE8B"/>
+    <circle cx="966" cy="438" r="7" fill="#DD7040"/>
+  </g>
+</svg>

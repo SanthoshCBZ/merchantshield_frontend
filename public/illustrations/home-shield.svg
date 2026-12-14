@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none" role="img" aria-label="Acuris shield over designed merchant report fields">
+  <rect width="640" height="360" rx="28" fill="#17130F"/>
+  <circle cx="520" cy="70" r="90" fill="#2D241C"/>
+  <circle cx="96" cy="300" r="80" fill="#231E19"/>
+  <path d="M320 42 430 84v78c0 70-46 122-110 148-64-26-110-78-110-148V84L320 42Z" fill="#C45A2D"/>
+  <path d="M320 64 408 98v64c0 52-34 92-88 114-54-22-88-62-88-114V98l88-34Z" fill="#DD7040"/>
+  <path d="M286 168 312 194l52-58" stroke="#FFF8F0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="78" y="118" width="92" height="28" rx="14" fill="#2D241C"/>
+  <rect x="470" y="128" width="108" height="28" rx="14" fill="#2D241C"/>
+  <rect x="96" y="214" width="78" height="28" rx="14" fill="#2D241C"/>
+  <rect x="468" y="222" width="92" height="28" rx="14" fill="#2D241C"/>
+  <circle cx="98" cy="132" r="6" fill="#4FAE8B"/>
+  <circle cx="490" cy="142" r="6" fill="#F0C4A8"/>
+  <circle cx="116" cy="228" r="6" fill="#D8A53A"/>
+  <circle cx="488" cy="236" r="6" fill="#4FAE8B"/>
+</svg>
